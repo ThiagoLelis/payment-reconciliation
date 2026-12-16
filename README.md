@@ -25,3 +25,11 @@ python3 check/check.py
 ```
 
 Do not edit the `check` folder.
+
+## Note on workflow
+
+With Matt Pocock's skills, the proper flow for a change would be: grill with docs → to spec →
+to ticket → implement → code review.
+
+I did not follow that flow here because this scenario does not need it: the task is small, tightly
+scoped, time-boxed to 8 minutes, and the rules are already written at the top of `reconcile.py`.
